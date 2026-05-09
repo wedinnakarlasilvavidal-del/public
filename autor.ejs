@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Autor</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Autor do Projeto</h1>
+</header>
+
+<main>
+
+<h2>Nome</h2>
+<p><%= nome %></p>
+
+<h2>Formações Acadêmicas</h2>
+
+<ul>
+  <% formacoes.forEach(formacao => { %>
+
+    <li>
+      <strong>Curso:</strong> <%= formacao.curso %> |
+      <strong>Instituição:</strong> <%= formacao.instituicao %> |
+      <strong>Ano:</strong> <%= formacao.ano %>
+    </li>
+
+  <% }) %>
+</ul>
+
+<h2>Experiências Profissionais</h2>
+
+<ul>
+  <% experiencias.forEach(experiencia => { %>
+
+    <li>
+      <strong>Função:</strong> <%= experiencia.funcao %> |
+      <strong>Empresa:</strong> <%= experiencia.empresa %> |
+      <strong>Ano:</strong> <%= experiencia.ano %>
+    </li>
+
+  <% }) %>
+</ul>
+
+<a href="/">Voltar</a>
+
+</main>
+
+<footer>
+  <p>Projeto Desenvolvimento Web II</p>
+</footer>
+
+</body>
+</html>

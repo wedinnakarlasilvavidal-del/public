@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Resultado</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Resultado da Média</h1>
+</header>
+
+<main>
+
+<h2>Dados do aluno</h2>
+
+<p><strong>Aluno:</strong> <%= nome %></p>
+
+<p><strong>Notas:</strong>
+<%= nota1 %>,
+<%= nota2 %>,
+<%= nota3 %>
+</p>
+
+<h2>Conta</h2>
+
+<p><%= conta %></p>
+
+<h2>Resposta</h2>
+
+<p>Média final: <%= media.toFixed(2) %></p>
+
+<p>Situação: <%= situacao %></p>
+
+<a href="/">Voltar</a>
+
+</main>
+
+<footer>
+  <p>Projeto Desenvolvimento Web II</p>
+</footer>
+
+</body>
+</html>

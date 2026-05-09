@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Média</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Calculadora de Média Escolar</h1>
+</header>
+
+<main>
+
+<h2>Enunciado</h2>
+
+<p>
+Informe as três notas do aluno para calcular a média final.
+</p>
+
+<form action="/media" method="POST">
+
+  <label>Nome do aluno</label>
+  <input type="text" name="nome" required>
+
+  <label>Nota 1</label>
+  <input type="number" step="0.1" name="nota1" required>
+
+  <label>Nota 2</label>
+  <input type="number" step="0.1" name="nota2" required>
+
+  <label>Nota 3</label>
+  <input type="number" step="0.1" name="nota3" required>
+
+  <button type="submit">Calcular Média</button>
+
+</form>
+
+<a href="/autor">Página do Autor</a>
+
+</main>
+
+<footer>
+  <p>Projeto Desenvolvimento Web II</p>
+</footer>
+
+</body>
+</html>
